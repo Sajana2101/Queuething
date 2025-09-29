@@ -26,6 +26,7 @@ namespace FunctionApp1
         public void Run(
             [QueueTrigger("myqueue-items", Connection = "AzureWebJobsStorage")] QueueMessage message)
         {
+
             _logger.LogInformation("Queue trigger received: {msg}", message.MessageText);
 
             var parts = message.MessageText.Split('|', StringSplitOptions.RemoveEmptyEntries);
