@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "Queuething": {
+      "commandName": "Project",
+      "commandLineArgs": "--port 7202",
+      "launchBrowser": false
+    }
+  }
+}

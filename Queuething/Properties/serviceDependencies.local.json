@@ -1,0 +1,20 @@
+{
+  "dependencies": {
+    "appInsights1": {
+      "type": "appInsights.sdk"
+    },
+    "storage1": {
+      "type": "storage.emulator",
+      "connectionId": "AzureWebJobsStorage"
+    },
+    "secrets1": {
+      "type": "secrets.user"
+    },
+    "storage2": {
+      "secretStore": "LocalSecretsFile",
+      "type": "storage.emulator",
+      "connectionId": "DefaultEndpointsProtocol=https;AccountName=st10433940storage;AccountKey=FeY8LnUmFNbbH+Xj5sCp7wPjK9lG+O5JC+4jT2gCmG7IidXhzXjaXYURM5oe+ZzUIrBO7ysLjgM2+ASttWQq4w==;EndpointSuffix=core.windows.net",
+      "dynamicId": null
+    }
+  }
+}
